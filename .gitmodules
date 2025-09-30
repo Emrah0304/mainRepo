@@ -1,0 +1,3 @@
+[submodule "subRepo"]
+	path = subRepo
+	url = git@github.com:Emrah0304/subRepo.git
